@@ -291,7 +291,7 @@ export default function SettingsPage() {
         <motion.div
           variants={staggerContainer}
           initial="hidden"
-          animate="show"
+          animate="visible"
           className="mb-8"
         >
           <motion.h1 variants={fadeInUp} className="text-2xl font-bold text-white">
@@ -335,7 +335,7 @@ export default function SettingsPage() {
               key={activeTab}
               variants={staggerContainer}
               initial="hidden"
-              animate="show"
+              animate="visible"
             >
               {/* ── Profile ── */}
               {activeTab === "profile" && (
